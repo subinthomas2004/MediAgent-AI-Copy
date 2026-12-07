@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/agentmonitorpanel.tsx","./src/components/layout.tsx","./src/pages/admindashboard.tsx","./src/pages/authpage.tsx","./src/pages/doctordashboard.tsx","./src/pages/patientdashboard.tsx","./src/services/api.ts","./src/types/index.ts"],"version":"5.9.3"}
